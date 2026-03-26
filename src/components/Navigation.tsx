@@ -32,6 +32,7 @@ const Navigation = () => {
     { name: "Home", href: "#", id: "" },
     { name: "About", href: "#about", id: "about" },
     { name: "Events", href: "#events", id: "events" },
+    { name: "Problems", href: "/problem-statements", id: "" },
     { name: "Sponsors", href: "#sponsors", id: "sponsors" },
     { name: "Team", href: "#organizers", id: "organizers" },
     { name: "FAQ", href: "#faq", id: "faq" },

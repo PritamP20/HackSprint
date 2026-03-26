@@ -9,6 +9,7 @@ import jeevita from "../assets/jeevitha.png";
 import binit from "../assets/Binit.png";
 import somesh from "../assets/somesh.jpeg";
 import manan from "../assets/manan.png";
+import tahir from "../assets/thahir.jpeg";
 
 const organizers = [
   {
@@ -21,19 +22,19 @@ const organizers = [
     name: "Manya",
     role: "PR Lead",
     image: Manya,
-    linkedIn: "https://www.linkedin.com/in/prerna-logachandran-b10a57249/",
+    linkedIn: "https://www.linkedin.com/in/manya395/",
   },
   {
-    name: "Liya",
+    name: "leah",
     role: "Event & Media Lead",
     image: liya,
-    linkedIn: "https://www.linkedin.com/in/aaditya-gowda-a9b328298/",
+    linkedIn: "https://www.linkedin.com/in/leahchakramakal/",
   },
   {
     name: "Saranya",
     role: "Marketing Head",
     image: saranya,
-    linkedIn: "https://www.linkedin.com/in/vyshnavi-reddy-b1b670290",
+    linkedIn: "https://www.linkedin.com/in/m-saranya-805559294/",
   },
   {
     name: "Karthik",
@@ -42,34 +43,40 @@ const organizers = [
     linkedIn: "https://www.linkedin.com/in/kartikjarali/",
   },
   {
-    name: "Jivitha Sheety",
-    role: "Sponsorship",
-    image: sheety,
-    linkedIn: "https://www.linkedin.com/in/satyam-kumar-9b1a4a2b8/",
-  },
-  {
-    name: "Jeevita R",
-    role: "Content Creation",
+    name: "Jeevitha R",
+    role: "Public Relations",
     image: jeevita,
-    linkedIn: "https://www.linkedin.com/in/tanush-shetty-9b1a4a2b8/",
-  },
-  {
-    name: "Binit",
-    role: "Design Lead",
-    image: binit,
     linkedIn: "#",
   },
   {
+    name: "Sheety",
+    role: "Devtraak Member",
+    image: sheety,
+    linkedIn: "#",
+  },
+  {
+    name: "Binit",
+    role: "Volunteer Coordinator",
+    image: binit,
+    linkedIn: "https://www.linkedin.com/in/binitgupta/",
+  },
+  {
     name: "Somesh",
-    role: "Marketing",
+    role: "Volunteer Coordinator",
     image: somesh,
-    linkedIn: "https://www.linkedin.com/in/deeksha-shetti-51b9362a3/",
+    linkedIn: "https://www.linkedin.com/in/somesh-s-talligeri-014228331/",
   },
   {
     name: "Manan",
-    role: "Finance",
+    role: "Volunteer Coordinator",
     image: manan,
-    linkedIn: "https://www.linkedin.com/in/pravitta-jeromie-506aab27b",
+    linkedIn: "https://www.linkedin.com/in/manan-mittal1123482/",
+  },
+  {
+    name: "Mohammed Tahir",
+    role: "Volunteer",
+    image: tahir,
+    linkedIn: "https://linkedin.com/in/mohammed-tahirr",
   },
 ];
 
